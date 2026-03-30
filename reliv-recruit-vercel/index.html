@@ -942,7 +942,7 @@ async function submitForm() {
 
   for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
     try {
-      const res = await fetchWithTimeout('/submit', { method: 'POST', body: fd }, 25000);
+      const res = await fetchWithTimeout('/api/submit', { method: 'POST', body: fd }, 25000);
 
       // Handle non-JSON or empty body gracefully
       let data;
